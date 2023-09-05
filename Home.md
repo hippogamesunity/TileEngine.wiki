@@ -3,5 +3,5 @@ Create fantasy worlds with Tile Engine! The asset includes tilesets and Level Bu
 
 ### How to add custom sprites
 * Put sprites to `TileEnginePixelEdition\Tiles\`
-* Set correct sprite settings (manually or use [Texture Import Tools](https://assetstore.unity.com/packages/tools/sprite-management/texture-import-tools-copy-slice-batch-220421)
+* Set correct sprite settings (manually or use [Texture Import Tools](https://assetstore.unity.com/packages/tools/sprite-management/texture-import-tools-copy-slice-batch-220421))
 * Select `Resources\SpriteCollection` and press `Refresh`
